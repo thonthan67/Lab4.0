@@ -1,7 +1,12 @@
 package com.example.lab40;
-public class TextNote extends  Note{
+
+public class TextNote extends Note{
     //Attribute
-    private String textContent;
+    private  String textContent;
+
+    public TextNote() {
+        super();
+    }
 
     //getter method
     public String getTextContent(){
@@ -9,14 +14,16 @@ public class TextNote extends  Note{
     }
 
     //setter method
-    public void setTextContent(String inputText){
-        this.textContent = inputText;
+    public void setTextContent(String newContent){
+        this.textContent = newContent;
+
+
     }
 
 
-    //method
-    @Override
-    void display() {
-        System.out.println(title + ":" + textContent + "(" + dateCreated + ")");
+    //Method
+    public String display(){
+        return title+":"+textContent+"("+dateCreated+")";
+        //System.out.println(title+":"+content+"("+createdDate+")");
     }
 }

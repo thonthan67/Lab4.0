@@ -1,22 +1,25 @@
 package com.example.lab40;
 
-public class checkListnote extends Note {
+import java.util.List;
 
+public class checkListnote extends Note{
     //Attribute
-    String itemList ;
+    private List<String> items;
 
     //getter method
-    public String getitemList(){
-        return itemList;
+    private List<String>getItems(){
+        return items;
+    }
+
+    //setter method
+    private void setItems(List<String> newItems){
+        this.items = newItems;
+    }
+    public String  getSummary(){
+        // String strItem = //loop for get data from List
+        // return title+":"+textContent+"("+createdDate+")";
+        return title+":"+"("+dateCreated+")";
     }
 
 
-    //method
-    @Override
-    void display() {
-        System.out.println(title + ":");
-        System.out.println(itemList);
-        System.out.println("Date:" + dateCreated);
-
-    }
 }
